@@ -1,0 +1,35 @@
+
+{
+<<<<<<< HEAD
+  "name": "student-records-ts-final",
+  "version": "1.0.0",
+  "description": "Student Records TypeScript Project",
+  "main": "students.ts",
+  "scripts": {
+    "dev": "tsx students.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+=======
+  "name": "kiosk-ts",
+  "version": "1.0.0",
+  "description": "Kiosk Inventory System using TypeScript",
+  "main": "kiosk.ts",
+  "scripts": {
+    "dev": "tsx kiosk.ts",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+>>>>>>> 5b4d3576eee468f2fd217a58f80126ced3d5fb9f
+  }
+}
